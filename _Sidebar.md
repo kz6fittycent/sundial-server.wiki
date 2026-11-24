@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Parents and Two-Factor](Parents-and-Two-Factor)
 - [Adding a Computer](Adding-a-Computer)
 - [Parent Page](Parent-Page)
 - [Remote Access](Remote-Access)

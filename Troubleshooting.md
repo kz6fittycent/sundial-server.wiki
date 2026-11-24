@@ -14,8 +14,18 @@ Make a new code. They last 15 minutes and work once.
 
 ## "This computer is no longer paired"
 
-It was removed on the server. Run `sudo sundial unpair`, then add it again.
+It was removed on the server, or it was paired again and the wrong entry was removed. Run `sudo sundial unpair`, then add it again.
 
 ## "Too many tries"
 
-Wait 15 minutes. To reset a password, run `sudo sundial-server passwd NAME`.
+Wait 15 minutes. To reset a password, run `sudo sundial-server passwd NAME`. For a lost phone, use a recovery code or run `sudo sundial-server two-factor-off NAME`.
+
+The lockout counts addresses. If devices at home reach the server through its public name, the router may make them all look like one; a local DNS record for that name avoids it.
+
+## Setup says "Open this page from your home network"
+
+Setup accepts only visitors on the home network. If you use a reverse proxy, set `trusted_proxy` ([[How It Works]]). Or make the first login with `sudo sundial-server passwd NAME`.
+
+## Server log
+
+`sudo snap logs sundial-server -n 50`

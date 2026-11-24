@@ -2,6 +2,8 @@
 
 On the home network, nothing here is needed.
 
+Setup shows these steps too.
+
 ## Now
 
 The server uses a self-signed certificate. To reach it from outside:

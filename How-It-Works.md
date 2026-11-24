@@ -5,14 +5,35 @@
 - With a self-signed certificate, the pairing code carries the start of the certificate's fingerprint (80 bits), and the computer connects to no other certificate.
 - The computer accepts only parent overrides and limits, and logs them as "via server".
 
-| File (in `/var/lib/sundial-server`) | Contents |
+Files are in `/var/snap/sundial-server/common/data` (the snap) or `/var/lib/sundial-server` (built from source; `--dir` changes it).
+
+| File | Contents |
 |---|---|
 | `hosts.json` | Computers, their last status and waiting changes |
 | `admins` | Parent logins (argon2 hashes) |
+| `two-factor.json` | Two-factor keys, and hashes of the recovery codes |
+| `sessions.json` | Sign-ins, as hashes that can't be used to sign in |
+| `server.toml` | Optional settings, below |
 | `tls/` | Certificate and key |
 | `control.sock` | Command line connection (root only) |
 
 The status includes window and page titles, the same as on the child's computer.
+
+## Settings
+
+`server.toml` is optional. Restart the server after changing it (`sudo snap restart sundial-server`).
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `listen` | `0.0.0.0:8461` | Address and port |
+| `trusted_proxy` | none | Address of your own reverse proxy, if you run one. It needs a publicly trusted certificate and must send `X-Forwarded-For`, which is believed only from this address. |
+
+## Sign-in
+
+- Passwords are stored as argon2 hashes. 5 wrong tries from one address lock it out for 15 minutes, and 10 wrong two-factor codes lock that login's codes for 15 minutes.
+- Two-factor codes are the usual 30-second ones (RFC 6238), and each works once.
+- A sign-in ends after 30 days, on sign-out, when the password changes, or when the login is removed.
+- The computer sends a hash made from its machine id, so pairing it again replaces its entry.
 
 ## Versions
 

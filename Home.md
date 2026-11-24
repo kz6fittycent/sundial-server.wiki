@@ -6,11 +6,12 @@ Sundial Server lets parents manage [Sundial](https://github.com/kz6fittycent/sun
 
 The accounts and activity in these screenshots are made up.
 
-**Work in progress:** there is no snap or release yet. Pages describe what exists now and say what is planned.
+**Work in progress:** the snap is in the candidate channel, and a released Sundial can't be paired with it yet. Pages describe version 0.2.0 and say what is planned.
 
 ## Pages
 
-- **[[Getting Started]]** - running the server and adding parents
+- **[[Getting Started]]** - installing and setup
+- **[[Parents and Two-Factor]]** - logins, passwords and two-factor sign-in
 - **[[Adding a Computer]]** - pairing and removing
 - **[[Parent Page]]** - what you can do, and what happens when a computer is offline
 - **[[Remote Access]]** - opening a port, dynamic DNS and certificates

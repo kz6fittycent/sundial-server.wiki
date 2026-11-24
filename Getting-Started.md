@@ -1,19 +1,21 @@
 # Getting Started
 
-A snap and a setup wizard are planned. For now, build from source (see the README) and run the server on a computer that stays on:
+Run the server on a computer that stays on. The snap is in the candidate channel for now:
 
 ```sh
-sudo sundial-server run
+sudo snap install sundial-server --channel candidate
 ```
 
-Add a login for each parent (at least 8 characters), then open `https://<server>:8461/`:
+It starts by itself. Open `https://<server>:8461/` **from your home network**. The browser warns once, because the certificate is self-signed.
 
-```sh
-sudo sundial-server passwd mom
-```
+## Setup
 
-Your browser warns once, because the certificate is self-signed.
+The first visit opens setup. It's open only until the first login exists, and only to visitors on the home network.
 
-<img src="images/sign-in.png" width="360" alt="Parent sign-in form">
+1. **Parents.** Make your login (at least 8 characters). The next page says which login is yours; add the other parent there.
+   <img src="images/setup-welcome.png" width="480" alt="Setup: make a login for yourself">
+   <img src="images/setup-parents.png" width="480" alt="Setup: your login, and adding another parent">
+2. **Away from home.** Router steps for using it from anywhere; see [[Remote Access]]. You can skip this.
+3. **Computers.** A pairing code; see [[Adding a Computer]].
 
-To remove a login: `sudo sundial-server passwd mom --delete`. These logins are separate from the ones on the child's computer.
+To sign in later, use the same address. You stay signed in for 30 days, through updates and restarts. Next: [[Parents and Two-Factor]].
