@@ -1,6 +1,6 @@
 # Parents and Two-Factor
 
-On the main page, open **Parents → Logins and passwords**.
+Open the **Parents** tab.
 
 <img src="images/parents.png" width="480" alt="The Parents page">
 

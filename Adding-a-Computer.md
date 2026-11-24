@@ -1,6 +1,6 @@
 # Adding a Computer
 
-1. On the parent page, press **Add a computer**.
+1. Open the **Computers** tab and press **Add a computer**.
 2. On the child's computer, run the command shown. **Copy command** copies it, with your server's address:
    ```sh
    sudo sundial pair ADDRESS CODE
@@ -19,6 +19,6 @@ Run `sudo sundial unpair`, then pair with a new code. A computer that says which
 
 ## Removing
 
-Under Computers on the main page, press **Remove...**. It shows whether the computer is online and asks first. Then run `sudo sundial unpair` on the child's computer. Its limits stay in force.
+In the **Computers** tab, press **Remove...**. It shows whether the computer is online and asks first. Then run `sudo sundial unpair` on the child's computer. Its limits stay in force.
 
-<img src="images/computers.png" width="560" alt="The Computers card">
+<img src="images/computers.png" width="560" alt="The Computers tab">
