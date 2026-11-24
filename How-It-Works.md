@@ -16,4 +16,4 @@ The status includes window and page titles, the same as on the child's computer.
 
 ## Versions
 
-`x.y.z`, with the patch number going up to 9 before the minor number goes up. Sundial and Sundial Server update separately; if their protocol versions differ, the computer says to update both.
+`x.y.z`. Releases count in threes: 0.1.0, 0.1.1, 0.1.2, then 0.2.0. Sundial and Sundial Server update separately; if their protocol versions differ, the computer says to update both.
