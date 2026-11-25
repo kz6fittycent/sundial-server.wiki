@@ -24,10 +24,11 @@ The page shows the last thing it heard and when. The computer keeps enforcing it
 
 | Change | Waits up to |
 |---|---|
+| Marking a place | Only while online |
 | Extra time, −15 min, end break, reset session | 30 minutes |
 | Allow until, or a lock with an end time | That time |
 | Lock until tomorrow's start, clear overrides | 12 hours |
-| Hours and limits, location on or off | 7 days |
+| Hours and limits, location on or off, removing a place | 7 days |
 
 A change that expires, or that the computer refuses, is noted beside the computer's name. Each change is applied at most once.
 
