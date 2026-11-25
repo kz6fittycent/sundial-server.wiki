@@ -14,6 +14,7 @@ The accounts and activity in these screenshots are made up.
 - **[[Parents and Two-Factor]]** - logins, passwords and two-factor sign-in
 - **[[Adding a Computer]]** - pairing and removing
 - **[[Parent Page]]** - what you can do, and what happens when a computer is offline
+- **[[Location]]** - where a child's computer is
 - **[[Remote Access]]** - opening a port, dynamic DNS and certificates
 - **[[How It Works]]** - the connection, files and versions
 - **[[Troubleshooting]]**

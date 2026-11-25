@@ -6,6 +6,7 @@ The page has the same tabs as Sundial's own window:
 |---|---|
 | **Today** | Time left, extra time, locks, usage, activity and recent events |
 | **Hours and limits** | Allowed hours for each day, session and break lengths |
+| **Location** | Where each computer is; see [[Location]] |
 | **Parents** | Logins, passwords and two-factor sign-in |
 | **Computers** | Add or remove a computer, and see which are online |
 
@@ -26,7 +27,7 @@ The page shows the last thing it heard and when. The computer keeps enforcing it
 | Extra time, −15 min, end break, reset session | 30 minutes |
 | Allow until, or a lock with an end time | That time |
 | Lock until tomorrow's start, clear overrides | 12 hours |
-| Hours and limits | 7 days |
+| Hours and limits, location on or off | 7 days |
 
 A change that expires, or that the computer refuses, is noted beside the computer's name. Each change is applied at most once.
 
