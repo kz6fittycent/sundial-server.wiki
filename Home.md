@@ -6,7 +6,7 @@ Sundial Server lets parents manage [Sundial](https://github.com/kz6fittycent/sun
 
 The accounts and activity in these screenshots are made up.
 
-**Work in progress:** the snap is in the candidate channel, and a released Sundial can't be paired with it yet. Pages describe version 0.2.0 and say what is planned.
+Sundial Server 0.3.1 pairs with Sundial 0.3.2 or later. Let's Encrypt certificates are planned; the server uses a self-signed certificate today.
 
 ## Pages
 

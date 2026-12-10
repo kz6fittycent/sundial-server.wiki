@@ -1,10 +1,19 @@
 # Getting Started
 
-Run the server on a computer that stays on. The snap is in the candidate channel for now:
+Run the server on a computer that stays on. Pick one way to install:
 
-```sh
-sudo snap install sundial-server --channel candidate
-```
+- **Ubuntu 26.04**, from the PPA (updates come with the system's):
+  ```sh
+  sudo add-apt-repository ppa:jimmy-tigert/sundial
+  sudo apt install sundial-server
+  ```
+- **Fedora 45**: download the `.rpm` from the [releases page](https://github.com/kz6fittycent/sundial-server/releases), then `sudo dnf install ./sundial-server-*.rpm`. If firewalld is on: `sudo firewall-cmd --permanent --add-port=8461/tcp && sudo firewall-cmd --reload`. Install the next release the same way.
+- **Anywhere with snapd** (still in the candidate channel):
+  ```sh
+  sudo snap install sundial-server --channel candidate
+  ```
+
+The `.deb` is also on the releases page, for Ubuntu 26.04 without the PPA.
 
 It starts by itself. Open `https://<server>:8461/` **from your home network**. The browser warns once, because the certificate is self-signed.
 

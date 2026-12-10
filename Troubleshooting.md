@@ -28,4 +28,4 @@ Setup accepts only visitors on the home network. If you use a reverse proxy, set
 
 ## Server log
 
-`sudo snap logs sundial-server -n 50`
+`sudo journalctl -u sundial-server -n 50` (`.deb` or `.rpm`), or `sudo snap logs sundial-server -n 50` (snap)

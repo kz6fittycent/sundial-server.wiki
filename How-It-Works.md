@@ -5,7 +5,7 @@
 - With a self-signed certificate, the pairing code carries the start of the certificate's fingerprint (80 bits), and the computer connects to no other certificate.
 - The computer accepts only parent overrides and limits, and logs them as "via server".
 
-Files are in `/var/snap/sundial-server/common/data` (the snap) or `/var/lib/sundial-server` (built from source; `--dir` changes it).
+Files are in `/var/lib/sundial-server` (the `.deb`, the `.rpm`, or built from source; `--dir` changes it) or `/var/snap/sundial-server/common/data` (the snap). Purging the `.deb` deletes them.
 
 | File | Contents |
 |---|---|
@@ -21,7 +21,7 @@ The status includes window and page titles, the same as on the child's computer.
 
 ## Settings
 
-`server.toml` is optional. Restart the server after changing it (`sudo snap restart sundial-server`).
+`server.toml` is optional. Restart the server after changing it (`sudo systemctl restart sundial-server`, or `sudo snap restart sundial-server` for the snap).
 
 | Setting | Default | Meaning |
 |---|---|---|
